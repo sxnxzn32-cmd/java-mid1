@@ -15,6 +15,6 @@ public class DiscountService {
             System.out.println("할인 X");
         }
 
-        return discount;
+        return discount * price / 100;
     }
 }
